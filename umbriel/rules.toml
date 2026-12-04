@@ -13,7 +13,7 @@ opacity = 1.0
 
 #No Blur in Browser
 [[window_rule]]
-match.app_id = "(librewolf|helium|vivaldi)"
+match.app_id = "(firefox|librewolf|helium|vivaldi)"
 opacity = 1.0
 default_scrolling_extent = 0.8
 

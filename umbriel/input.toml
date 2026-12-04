@@ -13,3 +13,7 @@ enabled = false
 
 #[input.focus]
 #follows_mouse = false
+
+[input.cursor]
+theme = "Bibata"
+size = 24
