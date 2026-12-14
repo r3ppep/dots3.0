@@ -13,7 +13,7 @@ opacity = 1.0
 
 #No Blur in Browser
 [[window_rule]]
-match.app_id = "(firefox|librewolf|helium|vivaldi)"
+match.app_id = "^(firefox|org[.]mozilla[.]firefox)$|librewolf|helium|vivaldi"
 opacity = 1.0
 default_scrolling_extent = 0.8
 
@@ -48,6 +48,11 @@ match.title = "^notificationtoasts_.+_desktop"
 default_position = { x = 0, y = 0, anchor = "bottom_right" }
 default_focused = false
 default_pinned = true
+
+[[window_rule]]
+match.app_id = "^steam_app_"
+default_workspace = "Game"
+
 
 [hot_corners.top_left]
 enabled = true

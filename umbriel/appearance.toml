@@ -65,7 +65,3 @@ workspaces = ["5", "6"]
 name = "Game"
 home_output = "GIGA-BYTE TECHNOLOGY CO., LTD. G27Q 23302B000777"
 persistent = false
-
-[[window_rule]]
-match.app_id = "^steam_app_"
-default_workspace = "gaming"
