@@ -1,0 +1,14 @@
+[general]
+
+autostart = ["noctalia --daemon"]
+xwayland = true
+show_cheatsheet = false
+focus_on_activate = true
+xwayland_native_resolution = true
+honor_restored_maximize = false
+
+
+[environment]
+QT_QPA_PLATFORM = "wayland"
+QT_QPA_PLATFORMTHEME = "gtk3"
+QT_QPA_PLATFORMTHEME_QT6 = "gtk3"

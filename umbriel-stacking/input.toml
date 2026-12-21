@@ -1,0 +1,19 @@
+[input]
+middle_click_paste = false
+
+[input.keyboard]
+layout = "de"
+
+[input.mouse]
+accel_profile = "flat"
+sensitivity = 0.0
+
+[input.tablet]
+enabled = false
+
+#[input.focus]
+#follows_mouse = false
+
+[input.cursor]
+theme = "Bibata"
+size = 24
