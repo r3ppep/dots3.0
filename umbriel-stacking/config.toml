@@ -4,7 +4,8 @@ files = [
     "general.toml",
     "input.toml",
     "keybinds.toml",
-    "rules.toml"
+    "rules.toml",
+    "animations.toml"
 ]
 
 [include.optional]

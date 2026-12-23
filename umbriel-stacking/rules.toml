@@ -1,5 +1,5 @@
 [[window_rule]]
-opacity = 0.90
+opacity = 1
 blur = true
 blur_optimized = true
 default_focused = true
